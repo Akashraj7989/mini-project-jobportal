@@ -1,4 +1,4 @@
-// Job Portal Application - Enhanced with Storage System
+// Job Portal Application - Enhanced with All New Features
 
 // In-Memory Storage System (Simulating Local/Session Storage)
 const userStorage = {
@@ -58,7 +58,7 @@ const userStorage = {
   }
 };
 
-// Application Data
+// Application Data with NEW FEATURES
 const appData = {
   jobs: [
     {
@@ -178,6 +178,7 @@ const appData = {
     { name: "Design", count: 340, description: "UI/UX, graphic design, and product design roles", icon: "🎨" }
   ],
   
+  // ENHANCED MCA JOBS with new additions
   mcaJobs: [
     {
       id: 11,
@@ -214,6 +215,67 @@ const appData = {
       skills: ["MySQL", "Oracle", "Database Design", "SQL"],
       experience: "1-3 years",
       posted: "3 days ago"
+    },
+    // NEW MCA JOBS
+    {
+      id: 14,
+      title: "QA Engineer - MCA",
+      company: "Capgemini",
+      location: "Pune, India",
+      salary: "₹4-9 LPA",
+      type: "Full-time",
+      description: "Test web and mobile applications. Fresh MCA graduates welcome.",
+      skills: ["Selenium", "JUnit", "TestNG", "Manual Testing"],
+      experience: "0-2 years",
+      posted: "Today"
+    },
+    {
+      id: 15,
+      title: "Junior DevOps - MCA",
+      company: "LTI",
+      location: "Mumbai, India",
+      salary: "₹5-10 LPA",
+      type: "Full-time",
+      description: "CI/CD pipeline setup and cloud infrastructure management.",
+      skills: ["Git", "Docker", "Jenkins", "AWS"],
+      experience: "0-1 years",
+      posted: "Today"
+    },
+    {
+      id: 16,
+      title: "BI Analyst - MCA",
+      company: "Deloitte",
+      location: "Hyderabad, India",
+      salary: "₹6-12 LPA",
+      type: "Full-time",
+      description: "Create dashboards and analyze business data for insights.",
+      skills: ["PowerBI", "SQL", "Tableau", "Excel"],
+      experience: "1-3 years",
+      posted: "1 day ago"
+    },
+    {
+      id: 17,
+      title: "Frontend Developer - MCA",
+      company: "Accenture",
+      location: "Bangalore, India",
+      salary: "₹5-11 LPA",
+      type: "Full-time",
+      description: "Build responsive web applications using modern frameworks.",
+      skills: ["React", "JavaScript", "CSS", "HTML"],
+      experience: "0-2 years",
+      posted: "2 days ago"
+    },
+    {
+      id: 18,
+      title: "Backend Developer - MCA",
+      company: "Cognizant",
+      location: "Chennai, India",
+      salary: "₹6-13 LPA",
+      type: "Full-time",
+      description: "Develop APIs and server-side applications for enterprise clients.",
+      skills: ["Node.js", "Python", "MongoDB", "REST APIs"],
+      experience: "1-3 years",
+      posted: "3 days ago"
     }
   ],
   
@@ -228,6 +290,7 @@ const appData = {
     {name: "Google India", jobs: 85, logo: "🏢"}
   ],
   
+  // ENHANCED ROADMAPS with new additions
   roadmaps: [
     {
       domain: "Software Development",
@@ -264,13 +327,140 @@ const appData = {
         {title: "Infrastructure as Code", skills: ["Terraform", "CloudFormation", "Ansible"], duration: "2-3 months"},
         {title: "Monitoring & Security", skills: ["CloudWatch", "Security Best Practices"], duration: "2-3 months"}
       ]
+    },
+    // NEW ROADMAPS
+    {
+      domain: "Cybersecurity",
+      icon: "🛡️",
+      description: "Complete roadmap to become a cybersecurity expert",
+      steps: [
+        {title: "Networking Fundamentals", skills: ["TCP/IP", "OSI Model", "Subnetting"], duration: "1-2 months"},
+        {title: "Security Basics", skills: ["Firewalls", "IDS/IPS", "VPN"], duration: "2-3 months"},
+        {title: "Ethical Hacking", skills: ["Penetration Testing", "Vulnerability Assessment"], duration: "3-4 months"}
+      ]
+    },
+    {
+      domain: "Mobile Development",
+      icon: "📱",
+      description: "Complete roadmap for Android and iOS development",
+      steps: [
+        {title: "Programming Languages", skills: ["Kotlin", "Swift", "Flutter"], duration: "2-3 months"},
+        {title: "Mobile UI/UX", skills: ["Material Design", "Human Interface Guidelines"], duration: "1-2 months"},
+        {title: "App Store Deployment", skills: ["Play Store", "App Store", "Testing"], duration: "1-2 months"}
+      ]
+    },
+    {
+      domain: "Product Management",
+      icon: "📊",
+      description: "Complete roadmap for product management roles",
+      steps: [
+        {title: "Market Research", skills: ["User Personas", "Market Analysis"], duration: "1-2 months"},
+        {title: "Product Strategy", skills: ["Roadmapping", "Feature Prioritization"], duration: "2-3 months"},
+        {title: "Analytics & Growth", skills: ["Product Analytics", "A/B Testing"], duration: "2-3 months"}
+      ]
+    },
+    {
+      domain: "Digital Marketing",
+      icon: "📈",
+      description: "Complete roadmap for digital marketing careers",
+      steps: [
+        {title: "SEO & SEM", skills: ["Google Ads", "SEO Optimization"], duration: "2-3 months"},
+        {title: "Social Media Marketing", skills: ["Facebook Ads", "Instagram Marketing"], duration: "1-2 months"},
+        {title: "Analytics & Conversion", skills: ["Google Analytics", "Conversion Optimization"], duration: "2-3 months"}
+      ]
+    }
+  ],
+
+  // NEW COURSES DATA
+  courses: [
+    {
+      id: 1,
+      title: "Full Stack Web Development",
+      provider: "TechAcademy",
+      description: "Master modern web development with React, Node.js, and MongoDB. Build real-world projects and deploy them.",
+      duration: "6 months",
+      level: "Beginner to Advanced",
+      price: "₹15,999",
+      rating: 4.8,
+      students: "12,450",
+      skills: ["React", "Node.js", "MongoDB", "Express", "JavaScript"],
+      icon: "💻"
+    },
+    {
+      id: 2,
+      title: "Data Science Masterclass",
+      provider: "DataLearn Pro",
+      description: "Comprehensive data science course covering Python, ML, and AI. Includes hands-on projects and career support.",
+      duration: "8 months",
+      level: "Intermediate",
+      price: "₹24,999",
+      rating: 4.9,
+      students: "8,750",
+      skills: ["Python", "Machine Learning", "Pandas", "TensorFlow", "Statistics"],
+      icon: "📊"
+    },
+    {
+      id: 3,
+      title: "AWS Cloud Solutions Architect",
+      provider: "CloudMasters",
+      description: "Complete AWS certification preparation with practical labs and real-world scenarios.",
+      duration: "4 months",
+      level: "Intermediate",
+      price: "₹18,999",
+      rating: 4.7,
+      students: "6,320",
+      skills: ["AWS", "Cloud Architecture", "DevOps", "Docker", "Kubernetes"],
+      icon: "☁️"
+    },
+    {
+      id: 4,
+      title: "Digital Marketing Pro",
+      provider: "MarketGuru",
+      description: "Master SEO, SEM, social media marketing, and analytics. Get industry-ready with live projects.",
+      duration: "3 months",
+      level: "Beginner",
+      price: "₹12,999",
+      rating: 4.6,
+      students: "15,200",
+      skills: ["SEO", "Google Ads", "Social Media", "Analytics", "Content Marketing"],
+      icon: "📈"
+    },
+    {
+      id: 5,
+      title: "Mobile App Development",
+      provider: "AppDev Institute",
+      description: "Build native and cross-platform mobile apps using React Native and Flutter.",
+      duration: "5 months",
+      level: "Intermediate",
+      price: "₹20,999",
+      rating: 4.8,
+      students: "7,890",
+      skills: ["React Native", "Flutter", "Dart", "Mobile UI", "App Store"],
+      icon: "📱"
+    },
+    {
+      id: 6,
+      title: "Cybersecurity Specialist",
+      provider: "SecureLearn",
+      description: "Learn ethical hacking, penetration testing, and security analysis. Industry certification included.",
+      duration: "6 months",
+      level: "Advanced",
+      price: "₹28,999",
+      rating: 4.9,
+      students: "4,560",
+      skills: ["Ethical Hacking", "Penetration Testing", "Network Security", "Cybersecurity", "Risk Assessment"],
+      icon: "🛡️"
     }
   ]
 };
 
-// Application State
+// Application State with Load More functionality
 let appState = {
-  currentSection: 'home'
+  currentSection: 'home',
+  displayedHomeJobs: 6,
+  displayedMCAJobs: 3,
+  homeJobsPerPage: 6,
+  mcaJobsPerPage: 3
 };
 
 // DOM Elements
@@ -283,6 +473,7 @@ document.addEventListener('DOMContentLoaded', function() {
   setupModals();
   setupFilters();
   setupSearch();
+  setupLoadMore();
   populateContent();
   updateUIForAuthState();
   showWelcomeNotification();
@@ -300,6 +491,10 @@ function initializeElements() {
     loginBtn: document.getElementById('loginBtn'),
     signupBtn: document.getElementById('signupBtn'),
     logoutBtn: document.getElementById('logoutBtn'),
+    
+    // Load More buttons
+    loadMoreHomeJobs: document.getElementById('loadMoreHomeJobs'),
+    loadMoreMCAJobs: document.getElementById('loadMoreMCAJobs'),
     
     // Modals
     loginModal: document.getElementById('loginModal'),
@@ -324,6 +519,11 @@ function initializeElements() {
     allCategoriesGrid: document.getElementById('allCategoriesGrid'),
     companiesGrid: document.getElementById('companiesGrid'),
     roadmapsGrid: document.getElementById('roadmapsGrid'),
+    coursesGrid: document.getElementById('coursesGrid'),
+    
+    // Dropdown job lists
+    bookmarkedJobsList: document.getElementById('bookmarkedJobsList'),
+    appliedJobsList: document.getElementById('appliedJobsList'),
     
     // Search
     searchInputs: document.querySelectorAll('.search-input'),
@@ -340,6 +540,40 @@ function showWelcomeNotification() {
   setTimeout(() => {
     showNotification('Welcome to JobPortal - Your professional career companion! 🚀', 'success');
   }, 1000);
+}
+
+// Load More Setup
+function setupLoadMore() {
+  if (elements.loadMoreHomeJobs) {
+    elements.loadMoreHomeJobs.addEventListener('click', loadMoreHomeJobs);
+  }
+  
+  if (elements.loadMoreMCAJobs) {
+    elements.loadMoreMCAJobs.addEventListener('click', loadMoreMCAJobs);
+  }
+}
+
+function loadMoreHomeJobs() {
+  appState.displayedHomeJobs += appState.homeJobsPerPage;
+  populateFeaturedJobs();
+  showNotification('More jobs loaded! 📋', 'success');
+  
+  // Hide button if all jobs are displayed
+  const totalJobs = [...appData.jobs, ...appData.mcaJobs].length;
+  if (appState.displayedHomeJobs >= totalJobs) {
+    elements.loadMoreHomeJobs.style.display = 'none';
+  }
+}
+
+function loadMoreMCAJobs() {
+  appState.displayedMCAJobs += appState.mcaJobsPerPage;
+  populateMCAJobs();
+  showNotification('More MCA jobs loaded! 🎓', 'success');
+  
+  // Hide button if all MCA jobs are displayed
+  if (appState.displayedMCAJobs >= appData.mcaJobs.length) {
+    elements.loadMoreMCAJobs.style.display = 'none';
+  }
 }
 
 // Navigation Setup
@@ -511,6 +745,7 @@ function handleLogin(e) {
     updateUIForAuthState();
     showNotification(`Welcome back, ${result.user.fullName}! 🎉`, 'success');
     e.target.reset();
+    updateDropdownJobLists();
   } else {
     showNotification(result.message, 'error');
   }
@@ -551,6 +786,7 @@ function handleSignup(e) {
     updateUIForAuthState();
     showNotification(`Welcome to JobPortal, ${result.user.fullName}! 🎉`, 'success');
     e.target.reset();
+    updateDropdownJobLists();
   } else {
     showNotification(result.message, 'error');
   }
@@ -575,11 +811,49 @@ function handleJobApplication(e) {
   showNotification('Application submitted successfully! We\'ll be in touch soon 📧', 'success');
   e.target.reset();
   populateContent(); // Refresh to show applied status
+  updateDropdownJobLists();
 }
 
 function toggleUserDropdown() {
   if (elements.userDropdown) {
     elements.userDropdown.classList.toggle('hidden');
+    if (!elements.userDropdown.classList.contains('hidden')) {
+      updateDropdownJobLists();
+    }
+  }
+}
+
+// UPDATE DROPDOWN WITH JOB NAMES
+function updateDropdownJobLists() {
+  const currentUser = userStorage.getCurrentUser();
+  if (!currentUser) return;
+  
+  const allJobs = [...appData.jobs, ...appData.mcaJobs];
+  
+  // Update bookmarked jobs list
+  if (elements.bookmarkedJobsList) {
+    if (currentUser.bookmarkedJobs.length > 0) {
+      const bookmarkedJobNames = currentUser.bookmarkedJobs.map(jobId => {
+        const job = allJobs.find(j => j.id === jobId);
+        return job ? `<div class="job-list-item">${job.title} - ${job.company}</div>` : '';
+      }).join('');
+      elements.bookmarkedJobsList.innerHTML = bookmarkedJobNames;
+    } else {
+      elements.bookmarkedJobsList.innerHTML = '<div class="empty-list">No bookmarked jobs</div>';
+    }
+  }
+  
+  // Update applied jobs list
+  if (elements.appliedJobsList) {
+    if (currentUser.appliedJobs.length > 0) {
+      const appliedJobNames = currentUser.appliedJobs.map(jobId => {
+        const job = allJobs.find(j => j.id === jobId);
+        return job ? `<div class="job-list-item">${job.title} - ${job.company}</div>` : '';
+      }).join('');
+      elements.appliedJobsList.innerHTML = appliedJobNames;
+    } else {
+      elements.appliedJobsList.innerHTML = '<div class="empty-list">No applications yet</div>';
+    }
   }
 }
 
@@ -590,14 +864,22 @@ function updateUIForAuthState() {
   if (isLoggedIn && currentUser) {
     // Update header to show user info
     elements.navActions.innerHTML = `
-      <button class="user-button" id="userButton">
-        <div class="user-avatar">
-          <i class="fas fa-user"></i>
-        </div>
-        <span>Welcome, ${currentUser.fullName.split(' ')[0]}</span>
-        <i class="fas fa-chevron-down"></i>
-      </button>
+      <div class="user-dropdown-container" style="position: relative;">
+        <button class="user-button" id="userButton">
+          <div class="user-avatar">
+            <i class="fas fa-user"></i>
+          </div>
+          <span>Welcome, ${currentUser.fullName.split(' ')[0]}</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+      </div>
     `;
+    
+    // Move dropdown into the container for proper positioning
+    const container = elements.navActions.querySelector('.user-dropdown-container');
+    if (container && elements.userDropdown) {
+      container.appendChild(elements.userDropdown);
+    }
     
     // Update user dropdown info
     if (elements.userDropdown) {
@@ -622,12 +904,7 @@ function updateUIForAuthState() {
       });
     }
     
-    // Position dropdown relative to user button
-    if (elements.userDropdown && userButton) {
-      elements.userDropdown.style.position = 'absolute';
-      elements.userDropdown.style.top = '100%';
-      elements.userDropdown.style.right = '0';
-    }
+    updateDropdownJobLists();
     
   } else {
     // Show login/signup buttons
@@ -650,6 +927,8 @@ function updateUIForAuthState() {
     
     if (elements.userDropdown) {
       elements.userDropdown.classList.add('hidden');
+      // Move dropdown back to body
+      document.body.appendChild(elements.userDropdown);
     }
   }
 }
@@ -675,12 +954,19 @@ function populateContent() {
   populateMCAJobs();
   populateAllCategories();
   populateRoadmaps();
+  populateCourses();
 }
 
 function populateFeaturedJobs() {
   if (elements.featuredJobsGrid) {
-    const randomJobs = getRandomJobs(6);
+    const allJobs = [...appData.jobs, ...appData.mcaJobs];
+    const randomJobs = getRandomJobs(appState.displayedHomeJobs, allJobs);
     elements.featuredJobsGrid.innerHTML = randomJobs.map(job => createJobCard(job)).join('');
+    
+    // Show/hide load more button
+    if (elements.loadMoreHomeJobs) {
+      elements.loadMoreHomeJobs.style.display = appState.displayedHomeJobs >= allJobs.length ? 'none' : 'block';
+    }
   }
 }
 
@@ -693,7 +979,13 @@ function populateSoftwareJobs() {
 
 function populateMCAJobs() {
   if (elements.mcaJobsGrid) {
-    elements.mcaJobsGrid.innerHTML = appData.mcaJobs.map(job => createJobCard(job)).join('');
+    const displayedJobs = appData.mcaJobs.slice(0, appState.displayedMCAJobs);
+    elements.mcaJobsGrid.innerHTML = displayedJobs.map(job => createJobCard(job)).join('');
+    
+    // Show/hide load more button
+    if (elements.loadMoreMCAJobs) {
+      elements.loadMoreMCAJobs.style.display = appState.displayedMCAJobs >= appData.mcaJobs.length ? 'none' : 'block';
+    }
   }
 }
 
@@ -718,6 +1010,13 @@ function populateCompanies() {
 function populateRoadmaps() {
   if (elements.roadmapsGrid) {
     elements.roadmapsGrid.innerHTML = appData.roadmaps.map(roadmap => createRoadmapCard(roadmap)).join('');
+  }
+}
+
+// NEW COURSES POPULATION
+function populateCourses() {
+  if (elements.coursesGrid) {
+    elements.coursesGrid.innerHTML = appData.courses.map(course => createCourseCard(course)).join('');
   }
 }
 
@@ -817,9 +1116,49 @@ function createRoadmapCard(roadmap) {
   `;
 }
 
+// NEW COURSE CARD CREATOR
+function createCourseCard(course) {
+  return `
+    <div class="course-card">
+      <div class="course-card__header">
+        <div class="course-card__icon">${course.icon}</div>
+        <h3 class="course-card__title">${course.title}</h3>
+        <div class="course-card__provider">${course.provider}</div>
+      </div>
+      <p class="course-card__description">${course.description}</p>
+      <div class="course-card__info">
+        <div class="course-info-item">
+          <i class="fas fa-clock"></i>
+          ${course.duration}
+        </div>
+        <div class="course-info-item">
+          <i class="fas fa-level-up-alt"></i>
+          ${course.level}
+        </div>
+        <div class="course-info-item">
+          <i class="fas fa-users"></i>
+          ${course.students} students
+        </div>
+      </div>
+      <div class="course-card__skills">
+        ${course.skills.map(skill => `<span class="skill-tag">${skill}</span>`).join('')}
+      </div>
+      <div class="course-card__footer">
+        <div class="course-card__rating">
+          <i class="fas fa-star"></i>
+          ${course.rating} rating
+        </div>
+        <button class="course-card__enroll btn btn--primary" onclick="enrollCourse(${course.id})" title="Enroll in this course">
+          <i class="fas fa-graduation-cap"></i> Enroll - ${course.price}
+        </button>
+      </div>
+    </div>
+  `;
+}
+
 // Utility Functions
-function getRandomJobs(count) {
-  const allJobs = [...appData.jobs, ...appData.mcaJobs];
+function getRandomJobs(count, jobsArray = null) {
+  const allJobs = jobsArray || [...appData.jobs, ...appData.mcaJobs];
   const shuffled = allJobs.sort(() => 0.5 - Math.random());
   return shuffled.slice(0, count);
 }
@@ -843,6 +1182,7 @@ function toggleBookmark(jobId) {
   }
   
   populateContent(); // Refresh UI
+  updateDropdownJobLists();
 }
 
 function applyForJob(jobId) {
@@ -879,6 +1219,20 @@ function applyForJob(jobId) {
   }
   
   showModal('applicationModal');
+}
+
+// NEW COURSE ENROLLMENT FUNCTION
+function enrollCourse(courseId) {
+  if (!userStorage.isLoggedIn()) {
+    showModal('loginModal');
+    showNotification('Please login to enroll in courses', 'info');
+    return;
+  }
+  
+  const course = appData.courses.find(c => c.id === courseId);
+  if (course) {
+    showNotification(`Successfully enrolled in ${course.title}! 🎓`, 'success');
+  }
 }
 
 function showCategoryJobs(categoryName) {
@@ -945,6 +1299,10 @@ function performSearch() {
     if (filteredJobs.length > 0) {
       elements.featuredJobsGrid.innerHTML = filteredJobs.map(job => createJobCard(job)).join('');
       showNotification(`Found ${filteredJobs.length} jobs matching your search 🎯`, 'success');
+      // Hide load more button during search
+      if (elements.loadMoreHomeJobs) {
+        elements.loadMoreHomeJobs.style.display = 'none';
+      }
     } else {
       elements.featuredJobsGrid.innerHTML = `
         <div style="text-align: center; padding: 40px; color: #666; font-size: 18px; grid-column: 1 / -1;">
@@ -1067,7 +1425,8 @@ function showNotification(message, type = 'info') {
 document.addEventListener('click', (e) => {
   if (elements.userDropdown && !elements.userDropdown.classList.contains('hidden')) {
     const userButton = document.getElementById('userButton');
-    if (userButton && !userButton.contains(e.target) && !elements.userDropdown.contains(e.target)) {
+    const dropdownContainer = document.querySelector('.user-dropdown-container');
+    if (userButton && dropdownContainer && !dropdownContainer.contains(e.target)) {
       elements.userDropdown.classList.add('hidden');
     }
   }
