@@ -20,6 +20,7 @@
                 <a href="#jobs" class="nav__link" data-section="jobs">Jobs</a>
                 <a href="#categories" class="nav__link" data-section="categories">Categories</a>
                 <a href="#roadmaps" class="nav__link" data-section="roadmaps">Roadmaps</a>
+                <a href="#courses" class="nav__link" data-section="courses">Courses</a>
             </div>
             <div class="nav__actions" id="navActions">
                 <button class="btn btn--outline btn--sm" id="loginBtn">Login</button>
@@ -52,6 +53,32 @@
             </div>
 
             <!-- Statistics Section -->
+            <div class="stats">
+                <div class="container">
+                    <div class="stats__grid">
+                        <div class="stat-card">
+                            <div class="stat-card__icon">💼</div>
+                            <div class="stat-card__number">8,450</div>
+                            <div class="stat-card__label">Total Jobs</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">🏢</div>
+                            <div class="stat-card__number">1,200</div>
+                            <div class="stat-card__label">Companies</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">👥</div>
+                            <div class="stat-card__number">125,000</div>
+                            <div class="stat-card__label">Active Users</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">✅</div>
+                            <div class="stat-card__number">2,340</div>
+                            <div class="stat-card__label">Jobs Filled This Month</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
             <!-- Featured Jobs -->
             <div class="featured-jobs">
@@ -59,6 +86,9 @@
                     <h2 class="section-title">Featured Jobs</h2>
                     <div class="jobs-grid" id="featuredJobsGrid">
                         <!-- Jobs will be populated by JavaScript -->
+                    </div>
+                    <div class="load-more-container">
+                        <button class="btn btn--outline btn--lg" id="loadMoreHomeJobs">Load More Jobs</button>
                     </div>
                 </div>
             </div>
@@ -129,6 +159,9 @@
                     <div class="jobs-grid" id="mcaJobsGrid">
                         <!-- MCA jobs will be populated by JavaScript -->
                     </div>
+                    <div class="load-more-container">
+                        <button class="btn btn--outline btn--lg" id="loadMoreMCAJobs">Load More MCA Jobs</button>
+                    </div>
                 </div>
 
                 <!-- All Categories -->
@@ -150,6 +183,19 @@
                 </p>
                 <div class="roadmaps-grid" id="roadmapsGrid">
                     <!-- Roadmaps will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="section">
+            <div class="container">
+                <h2 class="section-title">Professional Courses</h2>
+                <p class="courses-subtitle">
+                    Enhance your skills with industry-relevant courses and certifications
+                </p>
+                <div class="courses-grid" id="coursesGrid">
+                    <!-- Courses will be populated by JavaScript -->
                 </div>
             </div>
         </section>
@@ -300,9 +346,15 @@
                 </a>
                 <a href="#" class="dropdown-item" id="bookmarksBtn">
                     <i class="fas fa-bookmark"></i> Bookmarked Jobs
+                    <div class="bookmarked-jobs-list" id="bookmarkedJobsList">
+                        <!-- Bookmarked job names will appear here -->
+                    </div>
                 </a>
                 <a href="#" class="dropdown-item" id="applicationsBtn">
                     <i class="fas fa-file-alt"></i> My Applications
+                    <div class="applied-jobs-list" id="appliedJobsList">
+                        <!-- Applied job names will appear here -->
+                    </div>
                 </a>
                 <div class="dropdown-divider"></div>
                 <a href="#" class="dropdown-item" id="logoutBtn">
@@ -311,33 +363,6 @@
             </div>
         </div>
     </div>
-                <div class="stats">
-                <div class="container">
-                    <div class="stats__grid">
-                        <div class="stat-card">
-                            <div class="stat-card__icon">💼</div>
-                            <div class="stat-card__number">8,450</div>
-                            <div class="stat-card__label">Total Jobs</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-card__icon">🏢</div>
-                            <div class="stat-card__number">1,200</div>
-                            <div class="stat-card__label">Companies</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-card__icon">👥</div>
-                            <div class="stat-card__number">125,000</div>
-                            <div class="stat-card__label">Active Users</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-card__icon">✅</div>
-                            <div class="stat-card__number">2,340</div>
-                            <div class="stat-card__label">Jobs Filled This Month</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
 
     <script src="app.js"></script>
 </body>
