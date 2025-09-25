@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobPortal - Find Your Dream Job</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <i class="fas fa-briefcase"></i>
+                <span>JobPortal</span>
+            </div>
+            <div class="nav__menu">
+                <a href="#home" class="nav__link active" data-section="home">Home</a>
+                <a href="#jobs" class="nav__link" data-section="jobs">Jobs</a>
+                <a href="#categories" class="nav__link" data-section="categories">Categories</a>
+                <a href="#roadmaps" class="nav__link" data-section="roadmaps">Roadmaps</a>
+            </div>
+            <div class="nav__actions" id="navActions">
+                <button class="btn btn--outline btn--sm" id="loginBtn">Login</button>
+                <button class="btn btn--primary btn--sm" id="signupBtn">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Home Section -->
+        <section id="home" class="section section--active">
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="container">
+                    <div class="hero__content">
+                        <h1 class="hero__title">Find Your Dream Job Today</h1>
+                        <p class="hero__subtitle">Discover thousands of professional opportunities from India's top companies</p>
+                        <div class="hero__search">
+                            <div class="search-bar">
+                                <input type="text" placeholder="Job title, keywords, or company" class="search-input">
+                                <input type="text" placeholder="Location" class="search-input">
+                                <button class="btn btn--primary search-btn">
+                                    <i class="fas fa-search"></i> Search Jobs
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics Section -->
+
+            <!-- Featured Jobs -->
+            <div class="featured-jobs">
+                <div class="container">
+                    <h2 class="section-title">Featured Jobs</h2>
+                    <div class="jobs-grid" id="featuredJobsGrid">
+                        <!-- Jobs will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Categories Overview -->
+            <div class="categories-overview">
+                <div class="container">
+                    <h2 class="section-title">Explore Categories</h2>
+                    <div class="categories-grid" id="categoriesGrid">
+                        <!-- Categories will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Companies -->
+            <div class="featured-companies">
+                <div class="container">
+                    <h2 class="section-title">Featured Companies</h2>
+                    <div class="companies-grid" id="companiesGrid">
+                        <!-- Companies will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jobs Section -->
+        <section id="jobs" class="section">
+            <div class="container">
+                <h2 class="section-title">Software Jobs</h2>
+                <div class="jobs-filters">
+                    <select class="form-control" id="experienceFilter">
+                        <option value="">All Experience Levels</option>
+                        <option value="0-2">0-2 years</option>
+                        <option value="2-5">2-5 years</option>
+                        <option value="5+">5+ years</option>
+                    </select>
+                    <select class="form-control" id="salaryFilter">
+                        <option value="">All Salary Ranges</option>
+                        <option value="0-10">₹0-10 LPA</option>
+                        <option value="10-20">₹10-20 LPA</option>
+                        <option value="20+">₹20+ LPA</option>
+                    </select>
+                    <select class="form-control" id="locationFilter">
+                        <option value="">All Locations</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                        <option value="Pune">Pune</option>
+                    </select>
+                </div>
+                <div class="jobs-grid" id="softwareJobsGrid">
+                    <!-- Software jobs will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="section">
+            <div class="container">
+                <h2 class="section-title">Job Categories</h2>
+                
+                <!-- MCA Jobs Special Section -->
+                <div class="mca-jobs-section">
+                    <h3 class="subsection-title">🎓 MCA Jobs - Perfect for MCA Graduates</h3>
+                    <p class="mca-description">
+                        Specialized opportunities designed for Master of Computer Applications graduates
+                    </p>
+                    <div class="jobs-grid" id="mcaJobsGrid">
+                        <!-- MCA jobs will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- All Categories -->
+                <div class="all-categories">
+                    <h3 class="subsection-title">All Categories</h3>
+                    <div class="categories-detailed-grid" id="allCategoriesGrid">
+                        <!-- All categories will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Roadmaps Section -->
+        <section id="roadmaps" class="section">
+            <div class="container">
+                <h2 class="section-title">Career Roadmaps</h2>
+                <p class="roadmap-subtitle">
+                    Professional pathways to guide your career development
+                </p>
+                <div class="roadmaps-grid" id="roadmapsGrid">
+                    <!-- Roadmaps will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Login Modal -->
+    <div class="modal hidden" id="loginModal">
+        <div class="modal__overlay">
+            <div class="modal__content">
+                <div class="modal__header">
+                    <h3>Login to Your Account</h3>
+                    <button class="modal__close" data-modal="loginModal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <form class="modal__form" id="loginForm">
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" name="email" class="form-control" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" name="password" class="form-control" required placeholder="Enter your password">
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="rememberMe">
+                            <span class="checkmark"></span>
+                            Remember Me
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Login to Account</button>
+                    <div class="modal__footer">
+                        <p>Don't have an account? <a href="#" id="switchToSignup">Sign up here</a></p>
+                        <p><a href="#" class="forgot-password">Forgot Password?</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal hidden" id="signupModal">
+        <div class="modal__overlay">
+            <div class="modal__content">
+                <div class="modal__header">
+                    <h3>Create Your Account</h3>
+                    <button class="modal__close" data-modal="signupModal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <form class="modal__form" id="signupForm">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" name="fullName" class="form-control" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" name="email" class="form-control" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" name="password" class="form-control" required placeholder="Create a password (min 6 characters)">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Confirm Password</label>
+                        <input type="password" name="confirmPassword" class="form-control" required placeholder="Confirm your password">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number (Optional)</label>
+                        <input type="tel" name="phone" class="form-control" placeholder="+91 9876543210">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Experience Level</label>
+                        <select name="experience" class="form-control">
+                            <option value="">Select Experience Level</option>
+                            <option value="fresher">Fresher (0-1 years)</option>
+                            <option value="junior">Junior (1-3 years)</option>
+                            <option value="mid">Mid-level (3-6 years)</option>
+                            <option value="senior">Senior (6+ years)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Skills (Optional)</label>
+                        <textarea name="skills" class="form-control" rows="3" placeholder="List your key skills (e.g., Java, Python, React...)"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Create Account</button>
+                    <div class="modal__footer">
+                        <p>Already have an account? <a href="#" id="switchToLogin">Login here</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Job Application Modal -->
+    <div class="modal hidden" id="applicationModal">
+        <div class="modal__overlay">
+            <div class="modal__content">
+                <div class="modal__header">
+                    <h3>Apply for Position</h3>
+                    <button class="modal__close" data-modal="applicationModal">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <form class="modal__form" id="applicationForm">
+                    <div class="form-group">
+                        <label class="form-label">Full Name</label>
+                        <input type="text" name="fullName" class="form-control" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" name="email" class="form-control" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input type="tel" name="phone" class="form-control" required placeholder="+91 9876543210">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Resume (PDF/DOC)</label>
+                        <input type="file" name="resume" class="form-control" accept=".pdf,.doc,.docx">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Cover Letter</label>
+                        <textarea name="coverLetter" class="form-control" rows="4" placeholder="Tell us why you're the perfect fit for this role..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- User Dropdown Menu -->
+    <div class="user-dropdown hidden" id="userDropdown">
+        <div class="user-dropdown__content">
+            <div class="user-dropdown__header">
+                <div class="user-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="user-info">
+                    <div class="user-name" id="userName">User Name</div>
+                    <div class="user-email" id="userEmail">user@email.com</div>
+                </div>
+            </div>
+            <div class="user-dropdown__menu">
+                <a href="#" class="dropdown-item" id="profileBtn">
+                    <i class="fas fa-user"></i> Profile
+                </a>
+                <a href="#" class="dropdown-item" id="bookmarksBtn">
+                    <i class="fas fa-bookmark"></i> Bookmarked Jobs
+                </a>
+                <a href="#" class="dropdown-item" id="applicationsBtn">
+                    <i class="fas fa-file-alt"></i> My Applications
+                </a>
+                <div class="dropdown-divider"></div>
+                <a href="#" class="dropdown-item" id="logoutBtn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </a>
+            </div>
+        </div>
+    </div>
+                <div class="stats">
+                <div class="container">
+                    <div class="stats__grid">
+                        <div class="stat-card">
+                            <div class="stat-card__icon">💼</div>
+                            <div class="stat-card__number">8,450</div>
+                            <div class="stat-card__label">Total Jobs</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">🏢</div>
+                            <div class="stat-card__number">1,200</div>
+                            <div class="stat-card__label">Companies</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">👥</div>
+                            <div class="stat-card__number">125,000</div>
+                            <div class="stat-card__label">Active Users</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card__icon">✅</div>
+                            <div class="stat-card__number">2,340</div>
+                            <div class="stat-card__label">Jobs Filled This Month</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
