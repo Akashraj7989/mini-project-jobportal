@@ -889,9 +889,10 @@ a:hover {
   display: flex;
   gap: 0.75rem;
   align-items: center;
+  position: relative;
 }
 
-/* User Dropdown */
+/* User Dropdown - FIXED POSITIONING AND SCROLLING */
 .user-button {
   display: flex;
   align-items: center;
@@ -912,15 +913,18 @@ a:hover {
 }
 
 .user-dropdown {
-  position: absolute;
-  top: 100%;
-  right: 0;
+  position: fixed !important;
+  top: 70px !important;
+  right: 20px !important;
   background: var(--bg-primary);
   border: 1px solid var(--border-light);
   border-radius: 8px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
-  min-width: 250px;
+  min-width: 280px;
+  max-width: 350px;
   z-index: 1001;
+  max-height: calc(100vh - 90px);
+  overflow-y: auto;
 }
 
 .user-dropdown.hidden {
@@ -966,6 +970,7 @@ a:hover {
   color: var(--text-secondary);
   text-decoration: none;
   transition: all 0.3s ease;
+  position: relative;
 }
 
 .dropdown-item:hover {
@@ -978,6 +983,40 @@ a:hover {
   height: 1px;
   background: var(--border-light);
   margin: 0.5rem 0;
+}
+
+/* Job Lists in Dropdown */
+.bookmarked-jobs-list,
+.applied-jobs-list {
+  margin-left: 2rem;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background: var(--bg-light);
+  border-radius: 4px;
+  font-size: 0.8rem;
+  max-height: 120px;
+  overflow-y: auto;
+  display: none;
+}
+
+.dropdown-item:hover .bookmarked-jobs-list,
+.dropdown-item:hover .applied-jobs-list {
+  display: block;
+}
+
+.job-list-item {
+  padding: 0.25rem 0;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.job-list-item:last-child {
+  border-bottom: none;
+}
+
+.empty-list {
+  color: var(--text-light);
+  font-style: italic;
 }
 
 /* Buttons */
@@ -1046,6 +1085,12 @@ a:hover {
   cursor: not-allowed;
 }
 
+/* Load More Button Container */
+.load-more-container {
+  text-align: center;
+  margin: 2rem 0;
+}
+
 /* Main Content */
 .main {
   margin-top: 70px;
@@ -1086,6 +1131,13 @@ a:hover {
   font-size: 1.5rem;
   font-weight: 600;
   text-align: center;
+}
+
+.courses-subtitle {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--text-secondary);
+  font-size: 1.125rem;
 }
 
 /* Hero Section */
@@ -1510,6 +1562,105 @@ a:hover {
   font-style: italic;
 }
 
+/* Courses Section */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.course-card {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-color: var(--internshala-blue);
+}
+
+.course-card__header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.course-card__icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.course-card__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.course-card__provider {
+  color: var(--internshala-blue);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.course-card__description {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.course-card__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.course-info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.course-info-item i {
+  color: var(--internshala-blue);
+}
+
+.course-card__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.course-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.course-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--warning-color);
+}
+
+.course-card__enroll {
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+}
+
 /* Filters */
 .jobs-filters {
   display: flex;
@@ -1570,7 +1721,7 @@ a:hover {
   color: var(--text-muted);
 }
 
-/* Modals */
+/* Modals - FIXED CENTERING */
 .modal {
   position: fixed;
   top: 0;
@@ -1582,6 +1733,7 @@ a:hover {
   align-items: center;
   justify-content: center;
   z-index: 2000;
+  padding: 20px;
 }
 
 .modal.hidden {
@@ -1602,10 +1754,11 @@ a:hover {
   background: var(--bg-primary);
   border-radius: 8px;
   max-width: 500px;
-  width: 90%;
+  width: 100%;
   max-height: 90vh;
   overflow-y: auto;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  margin: auto;
 }
 
 .modal__header {
@@ -1659,7 +1812,8 @@ a:hover {
 .featured-companies,
 #categories,
 #jobs,
-#roadmaps {
+#roadmaps,
+#courses {
   padding: 3rem 0;
 }
 
@@ -1704,7 +1858,8 @@ a:hover {
     grid-template-columns: 1fr;
   }
   
-  .roadmaps-grid {
+  .roadmaps-grid,
+  .courses-grid {
     grid-template-columns: 1fr;
   }
   
@@ -1714,6 +1869,11 @@ a:hover {
   
   .jobs-filters .form-control {
     min-width: auto;
+  }
+
+  .user-dropdown {
+    right: 10px !important;
+    min-width: 260px;
   }
 }
 
@@ -1737,6 +1897,11 @@ a:hover {
   
   .section-title {
     font-size: 1.5rem;
+  }
+
+  .user-dropdown {
+    right: 5px !important;
+    min-width: 240px;
   }
 }
 
